@@ -2,6 +2,10 @@
 
 **Paired-end RNA-seq · Nextflow · STAR · DESeq2**
 
+[![Source checks](https://github.com/Daniello333/POWB/actions/workflows/static-checks.yml/badge.svg)](https://github.com/Daniello333/POWB/actions/workflows/static-checks.yml)
+
+The automated workflow checks shell/Python syntax and required entry-point files. It does not run Nextflow or validate the biological analysis.
+
 An educational workflow connecting read preprocessing, mapping, quantification and downstream differential-expression analysis. The pipeline is implemented in [`rnaseq.nf`](rnaseq.nf), with Conda environments and separate R/Python analysis scripts.
 
 ## Pipeline
