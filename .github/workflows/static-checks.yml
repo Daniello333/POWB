@@ -1,0 +1,30 @@
+name: Source checks
+
+on:
+  push:
+    paths:
+      - '.github/workflows/static-checks.yml'
+      - 'get_data.sh'
+      - 'bin/**'
+      - 'rnaseq.nf'
+      - 'nextflow.config'
+  pull_request:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check shell script syntax
+        run: bash -n get_data.sh
+      - name: Check Python script syntax
+        run: python -m py_compile bin/make_heatmap.py
+      - name: Check pipeline entry-point files
+        run: test -s rnaseq.nf && test -s nextflow.config && test -f metadata/samples.tsv
