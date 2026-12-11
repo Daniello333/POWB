@@ -8,6 +8,14 @@ The automated workflow checks shell/Python syntax and required entry-point files
 
 This repository is a fork of [NatRadzik/POWB](https://github.com/NatRadzik/POWB).
 
+## My contribution
+
+- Updated code comments in `bin/make_heatmap.py` to clarify featureCounts parsing, gene selection and visualization ([upstream commit](https://github.com/NatRadzik/POWB/commit/62b2fe6a308d46ef0f7f11ad69a5e866ce89c2a1)).
+- Added documentation for the fork and lightweight GitHub Actions checks for shell/Python syntax and required pipeline files.
+
+The underlying RNA-seq workflow is collaborative upstream code. I do not claim authorship of the entire pipeline or a verified end-to-end run.
+
+
 An educational workflow connecting read preprocessing, mapping, quantification and downstream differential-expression analysis. The pipeline is implemented in [`rnaseq.nf`](rnaseq.nf), with Conda environments and separate R/Python analysis scripts.
 
 ## Pipeline
@@ -47,4 +55,4 @@ The command is the intended entry point; this repository does not include an end
 
 This project demonstrates workflow orchestration and the integration of common RNA-seq tools. Interpretation of differential expression depends on experimental design, biological replicates and appropriate quality control.
 
-**Author:** Daniel Drabik
+**Fork maintained by:** Daniel Drabik · **Original project:** [NatRadzik/POWB](https://github.com/NatRadzik/POWB)
