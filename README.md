@@ -6,6 +6,8 @@
 
 The automated workflow checks shell/Python syntax and required entry-point files. It does not run Nextflow or validate the biological analysis.
 
+This repository is a fork of [NatRadzik/POWB](https://github.com/NatRadzik/POWB).
+
 An educational workflow connecting read preprocessing, mapping, quantification and downstream differential-expression analysis. The pipeline is implemented in [`rnaseq.nf`](rnaseq.nf), with Conda environments and separate R/Python analysis scripts.
 
 ## Pipeline
